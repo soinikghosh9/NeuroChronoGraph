@@ -1,0 +1,14 @@
+# Versions used for the reported results (Python 3.12, Windows 11, CUDA 12.8).
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+scikit-learn>=1.5
+h5py>=3.11            # P-ADIC files
+mne>=1.8
+mne-icalabel>=0.9     # ICLabel in the harmonised cleaning step
+torch>=2.4            # reported runs: 2.11 + CUDA 12.8
+braindecode==1.5.2    # published baselines and pretrained encoders; pinned to the trained checkpoints
+safetensors>=0.4      # released weights
+huggingface_hub>=0.24 # pretrained encoders and released weights
+# torch-geometric is optional: only the legacy src/models/layers/gat_layer.py imports it, with a fallback,
+# and none of the reported models uses that layer.
